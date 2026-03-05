@@ -1,1 +1,13 @@
+// Rooms and room cards
+Room, Pride Rock, R
+Room, Pride lands, L
+Room, Meerkat's Kingdom, M
+Room, Elephant Graveyard, E
+Room, Tree of Life, T
+Room, Hakuna Matata, H
+Room, Ancient Tree, A
+Room, Outlands, O
+Room, Dismal swamp, S
 
+Space, Walkway, W
+Space, Unused, X
